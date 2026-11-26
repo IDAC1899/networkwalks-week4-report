@@ -94,7 +94,7 @@ exiftool on report 3 ──► "DB backup moved to /old" ──► mediroza_db_b
 1. `exiftool` on report 3 showed **Author: j.malik** and the comment *"DB backup moved to /old before site migration, do not delete"*.
 2. The backup in `/old/` could be downloaded with no login, and held two tables: `staff` and `shareholders`.
 
-**Findings:** 30 staff records with names, roles, emails, phone numbers, **national ID numbers and salaries**, and **10 shareholders** holding 4% to 18% each. (All names and figures are masked here on purpose.)
+**Findings:** 30 staff records with names, roles, emails, phone numbers, **national ID numbers and salaries** (from 19,000 for the receptionist to 160,000 for the medical director, a total payroll of 2,027,000), and **10 shareholders** holding 4% to 18% each. (Names and ID numbers are left out here on purpose.)
 
 ![Database backup](screenshots/m3-db-backup-masked.png)
 
